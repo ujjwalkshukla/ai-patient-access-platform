@@ -1,7 +1,7 @@
 # CareBridge AccessOS — Project Memory & Architecture Guide
 
 ## Product & UX Overview
-- **Prototype**: AI-native Patient Access Resolution Platform (**CareBridge AccessOS**) styled in Midnight Navy, Cobalt & Cyan healthcare SaaS palette (`#0B1E40`, `#0052CC`, `#00A8B5`, `#5B47FB`, `#F4F6FA`).
+- **Prototype**: AI-native Patient Access Resolution Platform (**CareBridge AccessOS**) styled in Midnight Navy, Cobalt & Cyan healthcare SaaS palette (`#0B1E40`, `#0052CC`, `#00A8B5`, `#5B47FB`, `#F4F6FA` — CSS tokens `--color-brand-*`). Keep all UI copy, comments, styles, and docs strictly vendor-neutral.
 - **Simulation & Safety Rules**: Explicit `"Synthetic data, simulated integrations."` persistent banner on all screens. Patient focus: **Sarah Mitchell (`PT10245`)** across regional post-M&A footprint (12 clinics, 3 mock EHRs: EHR-A Epic Downtown, EHR-B Cerner Westside, EHR-C athenaNorth, 1 CCaaS desk). Executive deck lives separately in `CareBridge-AccessOS-Executive-Deck.pptx`.
 - **Top Navigation Tabs** (`src/App.tsx`):
   1. `Overview` (`landing`)
@@ -38,4 +38,7 @@
   1. `npm run build` (`tsc -b && vite build`)
   2. `npm run lint` (`oxlint` — expect `0` errors; 1 pre-existing warning on `usePlatform` export in `src/store/PlatformContext.tsx`)
   3. `npm run build:html; Copy-Item "standalone/index.html" "carebridge-prototype.html" -Force`
-- **Deliverable**: Keep standalone bundle [carebridge-prototype.html](carebridge-prototype.html) updated alongside source edits.
+- **Deliverable**: Keep standalone bundle [carebridge-prototype.html](carebridge-prototype.html) updated alongside source edits (`standalone/` is gitignored intermediate output).
+- **Repository & Live Publishing**:
+  - **GitHub Repo**: `https://github.com/ujjwalkshukla/ai-patient-access-platform` (Public; source on `main`, built static site on `gh-pages` with `.nojekyll`).
+  - **Live URL**: `https://ujjwalkshukla.github.io/ai-patient-access-platform/` (`vite.config.ts` uses `base: './'` for subpath-safe asset loading; `gh` CLI `repo` scope pushes directly to `gh-pages` without needing Actions `workflow` scope).
