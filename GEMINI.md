@@ -1,7 +1,7 @@
 # CareBridge AccessOS — Project Memory & Architecture Guide
 
 ## Product & UX Overview
-- **Prototype**: AI-native Patient Access Resolution Platform (**CareBridge AccessOS**) styled in Innovaccer Analytics palette (`#0B1E40`, `#0052CC`, `#00A8B5`, `#5B47FB`, `#F4F6FA`).
+- **Prototype**: AI-native Patient Access Resolution Platform (**CareBridge AccessOS**) styled in Midnight Navy, Cobalt & Cyan healthcare SaaS palette (`#0B1E40`, `#0052CC`, `#00A8B5`, `#5B47FB`, `#F4F6FA`).
 - **Simulation & Safety Rules**: Explicit `"Synthetic data, simulated integrations."` persistent banner on all screens. Patient focus: **Sarah Mitchell (`PT10245`)** across regional post-M&A footprint (12 clinics, 3 mock EHRs: EHR-A Epic Downtown, EHR-B Cerner Westside, EHR-C athenaNorth, 1 CCaaS desk). Executive deck lives separately in `CareBridge-AccessOS-Executive-Deck.pptx`.
 - **Top Navigation Tabs** (`src/App.tsx`):
   1. `Overview` (`landing`)

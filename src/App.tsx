@@ -47,11 +47,11 @@ const AppShell: React.FC = () => {
         <ShieldAlert className="h-3.5 w-3.5 text-amber-700 shrink-0" />
         <span>Synthetic data, simulated integrations.</span>
         <span className="hidden sm:inline font-normal text-amber-900">
-          — Innovaccer Analytics theme • Regional multi-site prototype (12 clinics, 3 mock EHRs, 1 CCaaS desk).
+          — Regional multi-site healthcare access prototype (12 clinics, 3 mock EHRs, 1 CCaaS desk).
         </span>
       </div>
 
-      {/* Persistent Top Navigation — Innovaccer Analytics Midnight Navy & Cobalt */}
+      {/* Persistent Top Navigation — Midnight Navy & Cobalt */}
       <header className="sticky top-0 z-40 border-b border-[#1D3566] bg-[#0B1E40] text-white shadow-sm">
         <div className="max-w-[1440px] mx-auto px-4 py-2.5 flex flex-wrap items-center justify-between gap-3">
           <button
